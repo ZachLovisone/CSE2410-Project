@@ -1,0 +1,10 @@
+config_version=5
+
+[application]
+config/name="CSE2410 Project"
+config/features=PackedStringArray("4.7")
+config/icon="res://assets/icon.svg"
+
+[rendering]
+renderer/rendering_method="mobile"
+
