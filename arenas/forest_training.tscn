@@ -1,0 +1,214 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://arenas/forest_training.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/forest_training/forest.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/forest_training/main_platform.webp" id="3"]
+[ext_resource type="PackedScene" path="res://arenas/floating_platform.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://Characters/TrainingDummy/training_dummy.tscn" id="5"]
+
+[sub_resource type="AtlasTexture" id="MainPlatformTexture"]
+atlas = ExtResource("3")
+region = Rect2(22, 150, 2130, 540)
+
+[sub_resource type="StyleBoxFlat" id="HUDStyle"]
+bg_color = Color(0.035, 0.06, 0.11, 0.88)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_left = 10
+corner_radius_bottom_right = 10
+
+[sub_resource type="StyleBoxFlat" id="PauseStyle"]
+bg_color = Color(0.055, 0.085, 0.145, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.7, 0.9, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[node name="ForestTraining" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Background" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(640, 360)
+scale = Vector2(0.766, 0.766)
+texture = ExtResource("2")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(640, 360)
+
+[node name="Platforms" type="Node2D" parent="."]
+
+[node name="MainPlatform" type="StaticBody2D" parent="Platforms"]
+texture_filter = 1
+position = Vector2(640, 500)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="Platforms/MainPlatform"]
+position = Vector2(0, 54)
+scale = Vector2(0.45, 0.45)
+texture = SubResource("MainPlatformTexture")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Platforms/MainPlatform"]
+polygon = PackedVector2Array(-460, 0, 460, 0, 460, 45, 380, 110, 120, 150, -100, 150, -400, 100, -460, 45)
+
+[node name="LeftPlatform" parent="Platforms" instance=ExtResource("4")]
+position = Vector2(355, 355)
+
+[node name="RightPlatform" parent="Platforms" instance=ExtResource("4")]
+position = Vector2(925, 355)
+
+[node name="SpawnPoints" type="Node2D" parent="."]
+
+[node name="Player1" type="Marker2D" parent="SpawnPoints"]
+position = Vector2(500, 480)
+
+[node name="Player2" type="Marker2D" parent="SpawnPoints"]
+position = Vector2(950, 480)
+
+[node name="Player3" type="Marker2D" parent="SpawnPoints"]
+position = Vector2(300, 480)
+
+[node name="Player4" type="Marker2D" parent="SpawnPoints"]
+position = Vector2(650, 480)
+
+[node name="Fighters" type="Node2D" parent="."]
+
+[node name="TrainingDummy" parent="." instance=ExtResource("5")]
+position = Vector2(760, 500)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="TopPanel" type="Panel" parent="HUD"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 1264.0
+offset_bottom = 172.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("HUDStyle")
+
+[node name="Title" type="Label" parent="HUD"]
+offset_left = 32.0
+offset_top = 24.0
+offset_right = 700.0
+offset_bottom = 60.0
+theme_override_font_sizes/font_size = 26
+text = "RIVALS  /  TRAINING"
+mouse_filter = 2
+
+[node name="PauseButton" type="Button" parent="HUD"]
+offset_left = 1060.0
+offset_top = 28.0
+offset_right = 1248.0
+offset_bottom = 60.0
+focus_mode = 0
+text = "Pause  [Esc / Start]"
+
+[node name="PlayerStats" type="VBoxContainer" parent="HUD"]
+offset_left = 32.0
+offset_top = 68.0
+offset_right = 740.0
+offset_bottom = 164.0
+theme_override_constants/separation = 2
+mouse_filter = 2
+
+[node name="DummyStats" type="Label" parent="HUD"]
+offset_left = 830.0
+offset_top = 76.0
+offset_right = 1248.0
+offset_bottom = 154.0
+theme_override_font_sizes/font_size = 17
+text = "TRAINING DUMMY"
+horizontal_alignment = 2
+mouse_filter = 2
+
+[node name="FooterPanel" type="Panel" parent="HUD"]
+offset_left = 16.0
+offset_top = 616.0
+offset_right = 1264.0
+offset_bottom = 704.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("HUDStyle")
+
+[node name="Controls" type="Label" parent="HUD"]
+offset_left = 32.0
+offset_top = 624.0
+offset_right = 1248.0
+offset_bottom = 696.0
+theme_override_font_sizes/font_size = 17
+text = "A/D move  |  W / Space jump  |  S crouch  |  R attack  |  F heavy  |  Shift dodge\nController: stick / D-pad move  |  A jump  |  X attack  |  Y heavy  |  B dodge\nTab / Back: reset training  |  Esc / Start: pause  |  DPS = damage over the last 5 seconds"
+mouse_filter = 2
+
+[node name="PauseOverlay" type="Control" parent="HUD"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Shade" type="ColorRect" parent="HUD/PauseOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.65)
+
+[node name="Panel" type="Panel" parent="HUD/PauseOverlay"]
+offset_left = 430.0
+offset_top = 140.0
+offset_right = 850.0
+offset_bottom = 580.0
+theme_override_styles/panel = SubResource("PauseStyle")
+
+[node name="Buttons" type="VBoxContainer" parent="HUD/PauseOverlay/Panel"]
+offset_left = 24.0
+offset_top = 20.0
+offset_right = 396.0
+offset_bottom = 420.0
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="HUD/PauseOverlay/Panel/Buttons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "TRAINING PAUSED"
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="HUD/PauseOverlay/Panel/Buttons"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Resume"
+
+[node name="Reset" type="Button" parent="HUD/PauseOverlay/Panel/Buttons"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Reset training"
+
+[node name="Knockback" type="CheckButton" parent="HUD/PauseOverlay/Panel/Buttons"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Dummy knockback"
+button_pressed = true
+
+[node name="CharacterSelect" type="Button" parent="HUD/PauseOverlay/Panel/Buttons"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Character select"
+
+[node name="MainMenu" type="Button" parent="HUD/PauseOverlay/Panel/Buttons"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Main menu"
+
+[node name="Hint" type="Label" parent="HUD/PauseOverlay/Panel/Buttons"]
+layout_mode = 2
+text = "W/S or D-pad: navigate | Enter / A: select\nEsc / B / Start: resume"
+horizontal_alignment = 1

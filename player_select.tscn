@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ttlrkyqw3yhc"]
 
 [ext_resource type="Script" uid="uid://b55d5xq2yuegd" path="res://player_select.gd" id="1_yh01e"]
+[ext_resource type="PackedScene" path="res://arenas/forest_training.tscn" id="2_arena"]
 
 [node name="player_select" type="Control" unique_id=114344268]
 layout_mode = 3
@@ -14,3 +15,4 @@ offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yh01e")
+game_scene = ExtResource("2_arena")

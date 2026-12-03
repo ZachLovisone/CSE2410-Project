@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CyberpunkAttackData" format=3]
+
+[ext_resource type="Script" path="res://Characters/Cyberpunk/attack_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+animation = &"attack_1"
+duration = 0.6
+active_start = 0.2
+active_end = 0.4
+damage = 8.0
+knockback = Vector2(250, -210)
+damage_scaling = 0.012
+hitstun = 0.22
+hitbox_size = Vector2(64, 54)
+hitbox_offset = Vector2(28, -40)

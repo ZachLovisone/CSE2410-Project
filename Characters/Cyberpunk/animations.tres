@@ -1,0 +1,247 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/idle.png" id="idle"]
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/move_left.png" id="move_left"]
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/move_right.png" id="move_right"]
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/jump.png" id="jump"]
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/crouch.png" id="crouch"]
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/attack_1.png" id="attack_1"]
+[ext_resource type="Texture2D" path="res://Characters/Cyberpunk/textures/attack_2.png" id="attack_2"]
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("idle")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("idle")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("idle")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("idle")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_4"]
+atlas = ExtResource("idle")
+region = Rect2(1152, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_5"]
+atlas = ExtResource("idle")
+region = Rect2(1440, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_6"]
+atlas = ExtResource("idle")
+region = Rect2(1728, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="idle_7"]
+atlas = ExtResource("idle")
+region = Rect2(2016, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_left_0"]
+atlas = ExtResource("move_left")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_left_1"]
+atlas = ExtResource("move_left")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_left_2"]
+atlas = ExtResource("move_left")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_left_3"]
+atlas = ExtResource("move_left")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_left_4"]
+atlas = ExtResource("move_left")
+region = Rect2(1152, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_left_5"]
+atlas = ExtResource("move_left")
+region = Rect2(1440, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_right_0"]
+atlas = ExtResource("move_right")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_right_1"]
+atlas = ExtResource("move_right")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_right_2"]
+atlas = ExtResource("move_right")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_right_3"]
+atlas = ExtResource("move_right")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_right_4"]
+atlas = ExtResource("move_right")
+region = Rect2(1152, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="move_right_5"]
+atlas = ExtResource("move_right")
+region = Rect2(1440, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="jump_0"]
+atlas = ExtResource("jump")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="jump_1"]
+atlas = ExtResource("jump")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="jump_2"]
+atlas = ExtResource("jump")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="jump_3"]
+atlas = ExtResource("jump")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="jump_4"]
+atlas = ExtResource("jump")
+region = Rect2(1152, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="jump_5"]
+atlas = ExtResource("jump")
+region = Rect2(1440, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="crouch_0"]
+atlas = ExtResource("crouch")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="crouch_1"]
+atlas = ExtResource("crouch")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="crouch_2"]
+atlas = ExtResource("crouch")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="crouch_3"]
+atlas = ExtResource("crouch")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_1_0"]
+atlas = ExtResource("attack_1")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_1_1"]
+atlas = ExtResource("attack_1")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_1_2"]
+atlas = ExtResource("attack_1")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_1_3"]
+atlas = ExtResource("attack_1")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_1_4"]
+atlas = ExtResource("attack_1")
+region = Rect2(1152, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_1_5"]
+atlas = ExtResource("attack_1")
+region = Rect2(1440, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_0"]
+atlas = ExtResource("attack_2")
+region = Rect2(0, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_1"]
+atlas = ExtResource("attack_2")
+region = Rect2(288, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_2"]
+atlas = ExtResource("attack_2")
+region = Rect2(576, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_3"]
+atlas = ExtResource("attack_2")
+region = Rect2(864, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_4"]
+atlas = ExtResource("attack_2")
+region = Rect2(1152, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_5"]
+atlas = ExtResource("attack_2")
+region = Rect2(1440, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_6"]
+atlas = ExtResource("attack_2")
+region = Rect2(1728, 0, 288, 192)
+
+[sub_resource type="AtlasTexture" id="attack_2_7"]
+atlas = ExtResource("attack_2")
+region = Rect2(2016, 0, 288, 192)
+
+[resource]
+animations = [
+{"frames": [
+{"duration": 0.15, "texture": SubResource("idle_0")},
+{"duration": 0.15, "texture": SubResource("idle_1")},
+{"duration": 0.15, "texture": SubResource("idle_2")},
+{"duration": 0.15, "texture": SubResource("idle_3")},
+{"duration": 0.15, "texture": SubResource("idle_4")},
+{"duration": 0.15, "texture": SubResource("idle_5")},
+{"duration": 0.15, "texture": SubResource("idle_6")},
+{"duration": 0.15, "texture": SubResource("idle_7")}
+], "loop": true, "name": &"idle", "speed": 1.0},
+{"frames": [
+{"duration": 0.1, "texture": SubResource("move_left_0")},
+{"duration": 0.1, "texture": SubResource("move_left_1")},
+{"duration": 0.1, "texture": SubResource("move_left_2")},
+{"duration": 0.1, "texture": SubResource("move_left_3")},
+{"duration": 0.1, "texture": SubResource("move_left_4")},
+{"duration": 0.1, "texture": SubResource("move_left_5")}
+], "loop": true, "name": &"move_left", "speed": 1.0},
+{"frames": [
+{"duration": 0.1, "texture": SubResource("move_right_0")},
+{"duration": 0.1, "texture": SubResource("move_right_1")},
+{"duration": 0.1, "texture": SubResource("move_right_2")},
+{"duration": 0.1, "texture": SubResource("move_right_3")},
+{"duration": 0.1, "texture": SubResource("move_right_4")},
+{"duration": 0.1, "texture": SubResource("move_right_5")}
+], "loop": true, "name": &"move_right", "speed": 1.0},
+{"frames": [
+{"duration": 0.1, "texture": SubResource("jump_0")},
+{"duration": 0.1, "texture": SubResource("jump_1")},
+{"duration": 0.1, "texture": SubResource("jump_2")},
+{"duration": 0.1, "texture": SubResource("jump_3")},
+{"duration": 0.1, "texture": SubResource("jump_4")},
+{"duration": 0.1, "texture": SubResource("jump_5")}
+], "loop": false, "name": &"jump", "speed": 1.0},
+{"frames": [
+{"duration": 0.11, "texture": SubResource("crouch_0")},
+{"duration": 0.11, "texture": SubResource("crouch_1")},
+{"duration": 0.4, "texture": SubResource("crouch_2")},
+{"duration": 0.11, "texture": SubResource("crouch_3")}
+], "loop": false, "name": &"crouch", "speed": 1.0},
+{"frames": [
+{"duration": 0.1, "texture": SubResource("attack_1_0")},
+{"duration": 0.1, "texture": SubResource("attack_1_1")},
+{"duration": 0.1, "texture": SubResource("attack_1_2")},
+{"duration": 0.1, "texture": SubResource("attack_1_3")},
+{"duration": 0.1, "texture": SubResource("attack_1_4")},
+{"duration": 0.1, "texture": SubResource("attack_1_5")}
+], "loop": false, "name": &"attack_1", "speed": 1.0},
+{"frames": [
+{"duration": 0.1, "texture": SubResource("attack_2_0")},
+{"duration": 0.1, "texture": SubResource("attack_2_1")},
+{"duration": 0.1, "texture": SubResource("attack_2_2")},
+{"duration": 0.1, "texture": SubResource("attack_2_3")},
+{"duration": 0.1, "texture": SubResource("attack_2_4")},
+{"duration": 0.1, "texture": SubResource("attack_2_5")},
+{"duration": 0.1, "texture": SubResource("attack_2_6")},
+{"duration": 0.1, "texture": SubResource("attack_2_7")}
+], "loop": false, "name": &"attack_2", "speed": 1.0}
+]

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/forest_training/upper_platform.webp" id="1"]
+
+[sub_resource type="AtlasTexture" id="PlatformTexture"]
+atlas = ExtResource("1")
+region = Rect2(48, 219, 2077, 418)
+
+[sub_resource type="RectangleShape2D" id="Top"]
+size = Vector2(240, 14)
+
+[node name="FloatingPlatform" type="StaticBody2D"]
+texture_filter = 1
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 15.36)
+scale = Vector2(0.12, 0.12)
+texture = SubResource("PlatformTexture")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 7)
+shape = SubResource("Top")
+one_way_collision = true
+one_way_collision_margin = 8.0
