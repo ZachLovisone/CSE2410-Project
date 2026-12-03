@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ttlrkyqw3yhc"]
+
+[ext_resource type="Script" uid="uid://b55d5xq2yuegd" path="res://player_select.gd" id="1_yh01e"]
+
+[node name="player_select" type="Control" unique_id=114344268]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = -1.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yh01e")
